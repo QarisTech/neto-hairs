@@ -112,7 +112,7 @@
     "key": "ribbonFirst",
     "label": "Scrolling ribbon first phrase",
     "default": "The Neto Hairs experience",
-    "selector": ".ribbon-set>span:nth-of-type(odd)",
+    "selector": ".ribbon-set>span:nth-of-type(odd),.brand-ribbon>span:nth-of-type(odd)",
     "mode": "text",
     "max": 250
   },
@@ -121,7 +121,7 @@
     "key": "ribbonSecond",
     "label": "Scrolling ribbon second phrase",
     "default": "A look for every version of you",
-    "selector": ".ribbon-set>span:nth-of-type(even)",
+    "selector": ".ribbon-set>span:nth-of-type(even),.brand-ribbon>span:nth-of-type(even)",
     "mode": "text",
     "max": 250
   },
@@ -709,5 +709,326 @@
     "default": "Explore the collection",
     "mode": "text",
     "max": 80
+  },
+  {
+    "key": "videoRetry",
+    "group": "Client Cam",
+    "label": "Retry video button",
+    "default": "Retry video",
+    "max": 80
+  },
+  {
+    "key": "videoUnavailable",
+    "group": "Client Cam",
+    "label": "Video playback error",
+    "default": "Video is not ready or the connection was interrupted. Please retry.",
+    "max": 250
+  },
+  {
+    "key": "whatsappHeading",
+    "label": "WhatsApp order heading",
+    "selector": "#whatsapp-order-title",
+    "mode": "text",
+    "default": "Order on WhatsApp",
+    "max": 250,
+    "group": "Store interface"
+  },
+  {
+    "key": "whatsappName",
+    "label": "WhatsApp name label",
+    "selector": ".whatsapp-order-form [name=name]",
+    "mode": "label",
+    "default": "Your name",
+    "max": 250,
+    "group": "Store interface"
+  },
+  {
+    "key": "whatsappEmail",
+    "label": "WhatsApp email label",
+    "selector": ".whatsapp-order-form [name=email]",
+    "mode": "label",
+    "default": "Email",
+    "max": 250,
+    "group": "Store interface"
+  },
+  {
+    "key": "whatsappPhone",
+    "label": "WhatsApp phone label",
+    "selector": ".whatsapp-order-form [name=phone]",
+    "mode": "label",
+    "default": "Phone",
+    "max": 250,
+    "group": "Store interface"
+  },
+  {
+    "key": "whatsappConsent",
+    "label": "WhatsApp order consent",
+    "selector": ".whatsapp-order-form [name=consent]",
+    "mode": "label",
+    "default": "I agree to Neto Hairs contacting me about this order.",
+    "max": 250,
+    "group": "Store interface"
+  },
+  {
+    "key": "whatsappSubmit",
+    "label": "WhatsApp order submit",
+    "selector": ".whatsapp-order-form button",
+    "mode": "text",
+    "default": "Continue to WhatsApp",
+    "max": 250,
+    "group": "Store interface"
+  },
+  {
+    "key": "skipLink",
+    "label": "Skip link",
+    "selector": ".skip-link",
+    "default": "Skip to content",
+    "mode": "text",
+    "max": 300,
+    "group": "Store interface"
+  },
+  {
+    "key": "whatsappIntro",
+    "label": "WhatsApp order introduction",
+    "selector": "#whatsapp-order-intro",
+    "default": "We will save your selected hairs and open WhatsApp so Neto Hairs can confirm availability and the final details.",
+    "mode": "text",
+    "max": 300,
+    "group": "Store interface"
+  },
+  {
+    "key": "trackHeading",
+    "label": "Tracking heading",
+    "selector": "#tracking-heading",
+    "default": "Your order.",
+    "mode": "text",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackHelp",
+    "label": "Tracking help",
+    "selector": "#tracking-help",
+    "default": "Keep your tracking link private. Contact Neto Hairs if you have questions about your order.",
+    "mode": "text",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackBack",
+    "label": "Tracking back link",
+    "selector": "#tracking-back",
+    "default": "Back to the collection",
+    "mode": "text",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackCopyButton",
+    "label": "Copy tracking button",
+    "selector": "#copy-tracking",
+    "default": "Copy private tracking link",
+    "mode": "text",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "passwordHeading",
+    "label": "Password reset heading",
+    "selector": "#password-heading",
+    "default": "Reset your password",
+    "mode": "text",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "passwordNewLabel",
+    "label": "New password label",
+    "selector": "#reset-password [name=password]",
+    "default": "New password",
+    "mode": "label",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "passwordRepeatLabel",
+    "label": "Repeat password label",
+    "selector": "#reset-password [name=repeat]",
+    "default": "Repeat password",
+    "mode": "label",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "passwordSaveButton",
+    "label": "Save password button",
+    "selector": "#reset-password button",
+    "default": "Save new password",
+    "mode": "text",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "passwordBack",
+    "label": "Password back link",
+    "selector": "#password-back",
+    "default": "Return to sign in",
+    "mode": "text",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackMissing",
+    "label": "trackMissing",
+    "default": "Open the private tracking link or return here in the same browser used for checkout.",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackReturnHeading",
+    "label": "trackReturnHeading",
+    "default": "Request a return",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackReturnReason",
+    "label": "trackReturnReason",
+    "default": "Reason",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackReturnSubmit",
+    "label": "trackReturnSubmit",
+    "default": "Send return request",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackReturnReceived",
+    "label": "trackReturnReceived",
+    "default": "Return request received. Neto Hairs will review it.",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackLoadError",
+    "label": "trackLoadError",
+    "default": "Unable to load this order.",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackCopied",
+    "label": "trackCopied",
+    "default": "Private tracking link copied.",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "trackLinkLabel",
+    "label": "trackLinkLabel",
+    "default": "Private tracking link: ",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "passwordMismatch",
+    "label": "passwordMismatch",
+    "default": "Passwords do not match.",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "passwordMissingLink",
+    "label": "passwordMissingLink",
+    "default": "Open the full password-reset link from your email.",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "passwordUpdated",
+    "label": "passwordUpdated",
+    "default": "Password updated. You can now sign in.",
+    "max": 400,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_draft",
+    "label": "Order status: draft",
+    "default": "Draft",
+    "max": 100,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_quote_requested",
+    "label": "Order status: quote_requested",
+    "default": "Quote requested",
+    "max": 100,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_awaiting_payment",
+    "label": "Order status: awaiting_payment",
+    "default": "Awaiting payment",
+    "max": 100,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_processing",
+    "label": "Order status: processing",
+    "default": "Processing",
+    "max": 100,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_packed",
+    "label": "Order status: packed",
+    "default": "Packed",
+    "max": 100,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_shipped",
+    "label": "Order status: shipped",
+    "default": "Shipped",
+    "max": 100,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_delivered",
+    "label": "Order status: delivered",
+    "default": "Delivered",
+    "max": 100,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_cancelled",
+    "label": "Order status: cancelled",
+    "default": "Cancelled",
+    "max": 100,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_returned",
+    "label": "Order status: returned",
+    "default": "Returned",
+    "max": 100,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_paid_review",
+    "label": "Order status: paid_review",
+    "default": "Paid review",
+    "max": 100,
+    "group": "Customer pages"
+  },
+  {
+    "key": "orderStatus_expired",
+    "label": "Order status: expired",
+    "default": "Expired",
+    "max": 100,
+    "group": "Customer pages"
   }
 ]

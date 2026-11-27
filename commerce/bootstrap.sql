@@ -48,3 +48,12 @@ CREATE TABLE IF NOT EXISTS media_uploads(id TEXT PRIMARY KEY,kind TEXT NOT NULL,
 CREATE TABLE IF NOT EXISTS site_pages(id TEXT PRIMARY KEY,draft_json TEXT NOT NULL,published_json TEXT NOT NULL,version INTEGER NOT NULL DEFAULT 0,published_revision INTEGER NOT NULL DEFAULT 0,published_at TEXT);
 
 CREATE TABLE IF NOT EXISTS site_page_backups(id TEXT PRIMARY KEY,home_id TEXT NOT NULL,draft_json TEXT NOT NULL,published_json TEXT NOT NULL,version INTEGER NOT NULL,published_revision INTEGER NOT NULL,published_at TEXT,created_at TEXT NOT NULL);
+
+-- Business management extensions (existing installations migrate automatically).
+
+CREATE TABLE IF NOT EXISTS store_settings(id TEXT PRIMARY KEY,data TEXT NOT NULL,version INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS stock_movements(id TEXT PRIMARY KEY,product_id TEXT NOT NULL,option_key TEXT NOT NULL,before_qty INTEGER NOT NULL,after_qty INTEGER NOT NULL,reason TEXT NOT NULL,reference TEXT NOT NULL DEFAULT '',actor TEXT NOT NULL,created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS business_backups(id TEXT PRIMARY KEY,data TEXT NOT NULL,actor TEXT NOT NULL,created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS owner_passwords(email TEXT PRIMARY KEY,password_hash TEXT NOT NULL,env_tag TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS password_resets(hash TEXT PRIMARY KEY,email TEXT NOT NULL,expires_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS return_stock(id TEXT PRIMARY KEY,return_id TEXT NOT NULL UNIQUE,actor TEXT NOT NULL,created_at TEXT NOT NULL);

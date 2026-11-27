@@ -10,7 +10,7 @@ export function createNetlifyHandler({getSettings=runtimeSettings,makeClient=cre
  const path=url.pathname,env=getSettings(),ownerLogin={emailPresent:!!env.OWNER_EMAIL,emailMatchesJessica:(env.OWNER_EMAIL||'').toLowerCase()==='jessicanetochukwu@gmail.com',passwordHashPresent:!!env.OWNER_PASSWORD_HASH,passwordHashFingerprint:env.OWNER_PASSWORD_HASH?(await digest(env.OWNER_PASSWORD_HASH)).slice(0,16):null,passwordHashFormatValid:/^pbkdf2:210000:[a-f0-9]{32}:[a-f0-9]{64}$/.test(env.OWNER_PASSWORD_HASH||'')},settingsPresent={databaseUrl:!!env.LIBSQL_DATABASE_URL,authToken:!!env.LIBSQL_AUTH_TOKEN};
  const missingSettings=[...(!settingsPresent.databaseUrl?['LIBSQL_DATABASE_URL (or TURSO_DATABASE_URL)']:[]),...(!settingsPresent.authToken?['LIBSQL_AUTH_TOKEN (or TURSO_AUTH_TOKEN)']:[])];
  if(missingSettings.length){console.warn('Neto setup: missing runtime settings',settingsPresent);const error='The deployed Netlify function cannot read: '+missingSettings.join(', ')+'. Check Production/Functions settings and redeploy.';
- if(path==='/api/catalogue')return reply({products:seed.map(p=>({...p,active:false,sample:true,variants:p.variants.map(v=>({...v,stock:0}))}))});
+ if(path==='/api/catalogue')return reply({error:'The store catalogue is unavailable until the database is connected.',setupState:'missing_runtime_settings'},503);
  if(path==='/api/store/config')return reply({checkoutEnabled:false,enquiriesEnabled:false,shipping:[],databaseConfigured:false,setupState:'missing_runtime_settings',settingsPresent,missingSettings});
  return reply({error,setupState:'missing_runtime_settings',settingsPresent,missingSettings},503)}
  try{

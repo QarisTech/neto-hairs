@@ -1,3 +1,15 @@
+# Latest business backend update — 27 November 2026
+
+Use the complete source package at the repository root and retain the current Netlify environment variables. New database fields/tables are added automatically; do not reset the database or re-enter the original product seed.
+
+The update adds product creation, draft/published/archive states, texture/SKU editing and bulk actions; database-wide product links; customer profiles; manual and WhatsApp orders; stock movement history; supplier editing; inspected-return restocking; search/pagination; reports; account recovery and staff permissions; backup validation/restoration and scheduled notification retries. The floating WhatsApp button is configured for +234 813 460 2078 and can be edited in Store settings.
+
+Open `docs/BUSINESS_BACKEND_UPDATE.html` for deployment and operating instructions. `docs/BACKEND_ACCEPTANCE_UPDATE.csv` records the verification boundaries. Payments and delivery location/rate setup remain outside this update. Email delivery requires the existing Resend sender settings; the hourly scheduled function cannot be verified until Netlify deploys it.
+
+Business backups are private records, not source code: never upload customer backups or secret environment files to GitHub. The dashboard backup includes media references and CMS data. To keep website media copies offsite, use `scripts/backup-media.mjs`; retain source photo/video masters separately. See the handover guide before a restoration.
+
+---
+
 # Neto Hairs — custom Netlify store and CRM
 
 This is the backend source project for https://netohairs.netlify.app. It is NOT the earlier drag-and-drop storefront ZIP. No WooCommerce or WordPress plugins are needed. Your existing GitHub account is QarisTech. Netlify and Turso need to be configured before the new backend will work.
