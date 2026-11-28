@@ -208,7 +208,7 @@ function optionSummary(p){const inches=[...new Set(p.variants.map(v=>v.inches).f
 products=products.map(normalise);
 const $=s=>document.querySelector(s);
 const formatPrice=n=>n===null?copy('priceOnRequest','Price on request'):new Intl.NumberFormat('en-NG',{style:'currency',currency:'NGN',maximumFractionDigits:0}).format(n);
-let group='all', texture='', query='', sort='featured', selected=null, selectedLength=0, selectedOptionKey='', toastTimeout;
+let category=new URLSearchParams(location.search).get('category')||'',group='all', texture='', query='', sort='featured', selected=null, selectedLength=0, selectedOptionKey='', toastTimeout;
 let bag=[];
 try {
  const saved=JSON.parse(localStorage.getItem('neto-hairs-bag')||'[]');
@@ -217,12 +217,13 @@ try {
 function imageClass(p){return 'catalog-'+p.image}
 function unitPrice(p,length,key=null){const v=p.variants.find(v=>key?optionKey(v)===key:(v.inches||0)===length);return v?.price??null}
 let catalogueReady=false;let homepagePriority=[],cataloguePage=1;const fullShop=location.pathname==='/shop.html';let cataloguePageSize=fullShop?18:(matchMedia('(max-width:600px)').matches?6:12);if(fullShop){document.body.classList.add('full-shop');const initialTexture=new URLSearchParams(location.search).get('texture');if(['wave','curly','bob','straight'].includes(initialTexture))group=initialTexture}window.addEventListener('resize',()=>{const next=fullShop?18:(matchMedia('(max-width:600px)').matches?6:12);if(next!==cataloguePageSize){cataloguePageSize=next;cataloguePage=1;renderProducts()}});
+const categoryPicker=$('#shop-category');if(categoryPicker){categoryPicker.value=category;categoryPicker.onchange=()=>{category=categoryPicker.value;group='all';texture='';cataloguePage=1;renderProducts();if(fullShop){const url=new URL(location.href);if(category)url.searchParams.set('category',category);else url.searchParams.delete('category');url.searchParams.delete('texture');history.replaceState(null,'',url)}}}
 window.addEventListener('neto:cart-clear',()=>{bag=[];persistBag();renderBag()});
 window.addEventListener('neto:copy',()=>{renderProducts();renderBag()});
 window.addEventListener('neto:homepage',e=>{homepagePriority=e.detail.collection.priorityProducts;renderProducts()});
 window.addEventListener('neto:open-product',e=>openProduct(e.detail));
 function currentProducts(){
- const list=products.filter(p=>(group==='all'||p.texture===group)&&(!texture||p.texture===texture)&&(!query||(p.name+' '+p.sku+' '+p.description+' '+p.texture+' '+p.type+' '+p.colour).toLowerCase().includes(query)));
+ const list=products.filter(p=>(!category||(category==='wigs'?p.category!=='hair-care':(p.category||({straight:'bone-straight',bob:'bob-wigs',wave:'waves',curly:'curls'})[p.texture])===category))&&(group==='all'||(p.category!=='hair-care'&&p.texture===group))&&(!texture||(p.category!=='hair-care'&&p.texture===texture))&&(!query||(p.name+' '+p.sku+' '+p.description+' '+p.category+' '+p.texture+' '+p.type+' '+p.colour).toLowerCase().includes(query)));
  if(sort!=='featured')list.sort((a,b)=>{if(a.price===null)return b.price===null?0:1;if(b.price===null)return -1;return sort==='low'?a.price-b.price:b.price-a.price});
  if(sort==='featured'&&homepagePriority.length)list.sort((a,b)=>(homepagePriority.indexOf(a.id)<0?999:homepagePriority.indexOf(a.id))-(homepagePriority.indexOf(b.id)<0?999:homepagePriority.indexOf(b.id)));
  return list;
@@ -246,7 +247,7 @@ $('#sort').addEventListener('change',e=>{sort=e.target.value;cataloguePage=1;ren
 $('#search-open').addEventListener('click',()=>{$('.search-inline').hidden=false;$('#collection').scrollIntoView({behavior:reducedMotion()?'instant':'smooth'});$('#collection-search').focus({preventScroll:true})});
 $('#collection-search').addEventListener('input',e=>{query=e.target.value.toLowerCase().trim();cataloguePage=1;renderProducts()});
 $('#clear-search').addEventListener('click',()=>{query='';cataloguePage=1;$('#collection-search').value='';renderProducts();$('#collection-search').focus()});
-$('#reset-filters').addEventListener('click',()=>{cataloguePage=1;group='all';texture='';query='';cataloguePage=1;$('#collection-search').value='';renderProducts()});
+$('#reset-filters').addEventListener('click',()=>{cataloguePage=1;category='';if(categoryPicker)categoryPicker.value='';group='all';texture='';query='';cataloguePage=1;$('#collection-search').value='';renderProducts()});
 function reducedMotion(){return matchMedia('(prefers-reduced-motion: reduce)').matches}
 function openProduct(id){
  selected=products.find(p=>p.id===id);if(!selected)return;selectedLength=selected.lengths[0];selectedOptionKey=optionKey(selected.variants[0]);
