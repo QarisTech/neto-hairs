@@ -1,0 +1,197 @@
+/* Scoped Strand Studio reference components. */
+body.merchant-active{font-family:'DM Sans',system-ui,sans-serif;color:#251d27;background:#f8f7f9;font-size:16px;font-synthesis:none;--ink:#281f2c;--muted:#706777;--line:#ece7ed;--accent:#bb1450;--accent-dark:#981040;--soft:#f6edf3;--panel:#fff;--sidebar:236px}
+body.merchant-active *{box-sizing:border-box}
+body.merchant-active{margin:0}
+body.merchant-active button,body.merchant-active input,body.merchant-active textarea,body.merchant-active select{font:inherit}
+body.merchant-active button,body.merchant-active a,body.merchant-active input,body.merchant-active textarea,body.merchant-active select{-webkit-tap-highlight-color:transparent}
+body.merchant-active button{cursor:pointer}
+body.merchant-active a{color:inherit;text-decoration:none}
+body.merchant-active img{display:block;max-width:100%;object-fit:cover}
+body.merchant-active h1,body.merchant-active h2,body.merchant-active h3,body.merchant-active p{margin:0}
+body.merchant-active button:focus-visible,body.merchant-active a:focus-visible,body.merchant-active input:focus-visible,body.merchant-active select:focus-visible,body.merchant-active textarea:focus-visible{outline:2px solid #a44e80;outline-offset:3px}
+body.merchant-active .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+body.merchant-active [hidden]{display:none!important}
+body.merchant-active [data-icon]{display:inline-flex;vertical-align:middle;flex:none;align-items:center;justify-content:center}
+body.merchant-active [data-icon] svg{width:19px;height:19px}
+body.merchant-active .sidebar{position:fixed;inset:0 auto 0 0;width:var(--sidebar);background:#fff;border-right:1px solid #eee8ee;padding:29px 16px 18px;display:flex;flex-direction:column;z-index:12}
+body.merchant-active .brand{display:flex;align-items:center;gap:11px;margin:0 9px 43px;font-size:17px;font-weight:700;line-height:1.1;white-space:nowrap}
+body.merchant-active .brand-icon{height:35px;width:35px;border-radius:10px;background:#bb1450;color:#fff}
+body.merchant-active .brand-icon svg{width:22px;height:22px}
+body.merchant-active .brand small{display:block;font-size:10px;letter-spacing:.13em;color:#8a7785;margin-top:6px;font-weight:700}
+body.merchant-active .nav-label{font-size:10px;font-weight:700;letter-spacing:.15em;color:#837684;margin:0 13px 10px}
+body.merchant-active .sidebar nav{display:grid;gap:4px}
+body.merchant-active .sidebar nav a,body.merchant-active .side-link{min-height:44px;border-radius:8px;display:flex;align-items:center;gap:12px;padding:0 12px;font-size:14px;font-weight:600;color:#615765}
+body.merchant-active .sidebar nav a:hover,body.merchant-active .side-link:hover{background:#f8f4f7}
+body.merchant-active .sidebar nav a.active,body.merchant-active .side-link.active{background:#f5eaf1;color:#bb1450;font-weight:700}
+body.merchant-active .nav-count{font-size:11px;margin-left:auto;background:#efe4ec;color:#713958;border-radius:7px;padding:2px 6px}
+body.merchant-active .manage{margin-top:29px}
+body.merchant-active .external{margin-left:auto;color:#9a8c9a}
+body.merchant-active .external svg{width:15px;height:15px}
+body.merchant-active .sidebar-bottom{border-top:1px solid var(--line);margin-top:auto;padding:15px 9px 0;display:flex;align-items:center;gap:10px;font-size:13px}
+body.merchant-active .sidebar-bottom small{display:block;color:var(--muted);margin-top:2px;font-size:12px}
+body.merchant-active .avatar{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;font-weight:700;font-size:14px}
+body.merchant-active .plum{background:#6b3657;color:white}
+body.merchant-active .purple{background:#f1e7f0;color:#713f65}
+body.merchant-active .workspace{margin-left:var(--sidebar);min-height:100vh}
+body.merchant-active .topbar{height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:8}
+body.merchant-active .crumb,body.merchant-active .top-actions{display:flex;align-items:center;gap:14px;font-size:14px}
+body.merchant-active .crumb>span{color:var(--muted)}
+body.merchant-active .crumb>span:after{content:'/';margin-left:14px;color:#a99daa}
+body.merchant-active .top-actions{gap:16px}
+body.merchant-active .search-button,body.merchant-active .top-shop,body.merchant-active .icon-button{display:flex;align-items:center;justify-content:center;gap:9px;background:#fff;border:1px solid #eee8ee;border-radius:8px;color:#55495a;min-height:38px;padding:0 11px;font-size:13px;font-weight:600}
+body.merchant-active .search-button{min-width:208px;justify-content:flex-start;color:#756977}
+body.merchant-active .search-button kbd{margin-left:auto;background:#f5f2f5;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:11px}
+body.merchant-active .menu-button{display:none}
+body.merchant-active .top-shop:hover,body.merchant-active .search-button:hover,body.merchant-active .icon-button:hover{background:#faf6fa}
+body.merchant-active>main{max-width:1500px;margin:auto;padding:30px 32px 46px}
+body.merchant-active .page-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:22px}
+body.merchant-active .page-head h1{font-size:clamp(27px,3vw,35px);letter-spacing:-.045em;line-height:1.12}
+body.merchant-active .page-head p{color:var(--muted);margin-top:7px;font-size:14px;line-height:1.5}
+body.merchant-active .page-actions{display:flex;flex-wrap:wrap;gap:8px;flex:none}
+body.merchant-active .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 13px;border:1px solid #e8dfe8;border-radius:8px;background:white;color:#493a4d;font-size:14px;font-weight:700;white-space:nowrap}
+body.merchant-active .btn:hover{background:#faf5f9}
+body.merchant-active .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+body.merchant-active .btn.primary:hover{background:var(--accent-dark)}
+body.merchant-active .btn.danger{color:#a1304b}
+body.merchant-active .btn [data-icon] svg{width:17px;height:17px}
+body.merchant-active .text-button{border:0;background:none;padding:0;color:#bb1450;font-weight:700;font-size:13px}
+body.merchant-active .text-button:hover{text-decoration:underline}
+body.merchant-active .intro-banner{overflow:hidden;position:relative;min-height:156px;display:flex;align-items:center;background:linear-gradient(105deg,#f4e9f1 0%,#f2e6ee 60%,#d3acbc 100%);border:1px solid #f1e5ee;border-radius:14px;margin-bottom:20px}
+body.merchant-active .intro-banner .banner-text{position:relative;z-index:1;padding:20px 24px;max-width:75%}
+body.merchant-active .intro-banner .banner-kicker{color:#bb1450;font-size:11px;letter-spacing:.14em;font-weight:700;margin-bottom:7px}
+body.merchant-active .intro-banner h2{font-size:26px;letter-spacing:-.045em;margin-bottom:5px}
+body.merchant-active .intro-banner p{color:#62525f;font-size:14px;line-height:1.45}
+body.merchant-active .banner-link{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:#bb1450}
+body.merchant-active .banner-link:hover{text-decoration:underline}
+body.merchant-active .intro-banner img{position:absolute;right:0;top:0;height:100%;width:38%;object-position:center 37%;mask-image:linear-gradient(to right,transparent,#000 42%)}
+body.merchant-active .metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:19px}
+body.merchant-active .metric,body.merchant-active .panel{background:#fff;border:1px solid #eee8ef;border-radius:13px;box-shadow:0 2px 3px #331d3b04}
+body.merchant-active .metric{padding:15px 16px}
+body.merchant-active .metric-top{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:13px;color:#66596b;font-weight:700}
+body.merchant-active .metric-icon{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:#f4eaf3;color:#783f68}
+body.merchant-active .metric-icon.green{background:#e8f5ef;color:#2e7657}
+body.merchant-active .metric-icon.gold{background:#faf1e7;color:#98613c}
+body.merchant-active .metric-icon.blue{background:#eef0fa;color:#575c9d}
+body.merchant-active .metric strong{display:block;font-size:clamp(21px,2.15vw,29px);letter-spacing:-.055em;margin:8px 0 4px}
+body.merchant-active .metric small{font-size:12px;color:var(--muted)}
+body.merchant-active .dashboard-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:16px;margin-bottom:18px}
+body.merchant-active .panel{min-width:0}
+body.merchant-active .panel-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:16px 18px 12px}
+body.merchant-active .panel-heading h2{font-size:17px;letter-spacing:-.025em}
+body.merchant-active .panel-heading p{font-size:13px;color:var(--muted);margin-top:4px}
+body.merchant-active .panel-heading select{max-width:136px}
+body.merchant-active .chart{position:relative;padding:10px 19px 14px;display:grid;grid-template-columns:49px 1fr;gap:8px}
+body.merchant-active .chart-axis{height:126px;display:flex;flex-direction:column;justify-content:space-between;color:#756b78;font-size:11px;padding-bottom:1px}
+body.merchant-active .chart-plot{height:126px;position:relative;display:flex;justify-content:space-around;gap:6px;align-items:flex-end;background:repeating-linear-gradient(to top,#f1edf1 0px,#f1edf1 1px,transparent 1px,transparent 25%);border-bottom:1px solid #f1edf1}
+body.merchant-active .bar{width:min(24px,55%);height:max(2px,var(--bar));border:0;border-radius:5px 5px 0 0;background:#a76e92;position:relative}
+body.merchant-active .bar.today{background:#bb1450}
+body.merchant-active .bar:hover,body.merchant-active .bar:focus-visible{background:#4b2843}
+body.merchant-active .chart-labels{grid-column:2;display:flex;justify-content:space-around;color:#776b78;font-size:11px}
+body.merchant-active .stock-items{padding:0 17px}
+body.merchant-active .stock-row{display:flex;align-items:center;gap:11px;min-height:60px;border-top:1px solid #f2edf2}
+body.merchant-active .stock-row:first-child{border-top:0}
+body.merchant-active .thumb{width:39px;height:39px;flex:none;border-radius:7px;background:#f2e8ef;object-position:center 30%}
+body.merchant-active .photo-placeholder{display:grid;place-items:center;color:#83536f}
+body.merchant-active .stock-row .badge{margin-left:auto}
+body.merchant-active .stock-row b,body.merchant-active .record-name b{font-size:14px}
+body.merchant-active .stock-row small,body.merchant-active .record-name small{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+body.merchant-active .stock-footer{display:block;padding:11px 17px 13px;color:#783e60;font-size:13px;font-weight:700;border-top:1px solid var(--line);margin-top:4px}
+body.merchant-active .table-wrap{width:100%;overflow:auto}
+body.merchant-active .data-table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;white-space:nowrap}
+body.merchant-active .data-table th{background:#faf8fa;color:#6b606e;font-size:12px;font-weight:700}
+body.merchant-active .data-table td,body.merchant-active .data-table th{border-top:1px solid #f0ebf0;padding:12px 16px}
+body.merchant-active .data-table td:first-child,body.merchant-active .data-table th:first-child{padding-left:19px}
+body.merchant-active .data-table tbody tr:hover{background:#fdfbfd}
+body.merchant-active .data-table td:last-child{text-align:right}
+body.merchant-active .data-table th:last-child{text-align:right}
+body.merchant-active .record-name{display:flex;align-items:center;gap:9px}
+body.merchant-active .record-name .avatar{width:30px;height:30px;font-size:11px}
+body.merchant-active .currency{font-weight:700}
+body.merchant-active .badge{display:inline-flex;align-items:center;white-space:nowrap;padding:4px 8px;border-radius:7px;font-size:11px;font-weight:700;background:#f2ecf3;color:#6f4a73}
+body.merchant-active .badge.paid,body.merchant-active .badge.fulfilled,body.merchant-active .badge.published,body.merchant-active .badge.returning{background:#e8f5ed;color:#266749}
+body.merchant-active .badge.new,body.merchant-active .badge.unpaid,body.merchant-active .badge.low{background:#fff2e3;color:#8e5024}
+body.merchant-active .badge.processing{background:#f1e8f7;color:#705184}
+body.merchant-active .badge.cancelled,body.merchant-active .badge.refunded,body.merchant-active .badge.out{background:#fae8ee;color:#9a3453}
+body.merchant-active .badge.vip{background:#f1e9f8;color:#674288}
+body.merchant-active .filters{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 17px}
+body.merchant-active .filters input{min-width:200px;max-width:100%}
+body.merchant-active .filters select{max-width:185px}
+body.merchant-active .empty{padding:22px;color:var(--muted);font-size:14px}
+body.merchant-active .settings-panel{max-width:635px;padding:19px}
+body.merchant-active .settings-panel>.btn{margin-top:15px}
+body.merchant-active .settings-panel h2{font-size:18px;margin-bottom:14px}
+body.merchant-active .settings-panel p{color:var(--muted);font-size:14px;line-height:1.5;margin-top:9px}
+body.merchant-active .settings-panel form{padding-bottom:16px}
+body.merchant-active .settings-panel+.settings-panel{margin-top:16px}
+body.merchant-active .loading{padding:20px;color:var(--muted)}
+body.merchant-active .error-box{color:#9a3453;background:#faedf0;padding:10px 12px;border-radius:8px;font-size:14px}
+body.merchant-active input,body.merchant-active textarea,body.merchant-active select{width:100%;min-height:40px;border:1px solid #e6dce5;border-radius:8px;background:#fff;color:#2b2130;padding:8px 11px;min-width:0}
+body.merchant-active textarea{min-height:78px;resize:vertical}
+body.merchant-active select{appearance:none;padding-right:28px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23766a78' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 8px center}
+body.merchant-active input[type=checkbox]{width:17px;min-height:17px;accent-color:var(--accent)}
+body.merchant-active label.field{display:grid;gap:6px;font-size:14px;font-weight:700;color:#483c4a}
+body.merchant-active .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+body.merchant-active .form-grid .full{grid-column:1/-1}
+body.merchant-active .form-foot{display:flex;justify-content:flex-end;gap:9px;flex-wrap:wrap;margin-top:17px}
+body.merchant-active .check-row{display:flex;align-items:center;gap:8px;font-size:14px}
+body.merchant-active .upload-preview{width:72px;height:82px;border-radius:9px;object-position:50% 28%}
+body.merchant-active .upload-area{border:1px dashed #d4bdce;background:#fbf8fa;border-radius:9px;min-height:84px;padding:10px;display:flex;align-items:center;gap:12px}
+body.merchant-active .upload-area input{padding:5px;background:transparent;border:0;font-size:13px}
+body.merchant-active .dialog-header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:18px}
+body.merchant-active .dialog-header h2{font-size:23px;letter-spacing:-.035em}
+body.merchant-active .dialog-header p{color:var(--muted);font-size:14px;margin-top:4px}
+body.merchant-active .dialog-header .icon-button{min-height:36px}
+body.merchant-active .dialog-body{display:grid;gap:12px}
+body.merchant-active dialog{width:min(570px,calc(100% - 24px));max-height:calc(100% - 24px);border:1px solid var(--line);border-radius:16px;padding:21px;margin:auto;background:white;color:var(--ink);box-shadow:0 18px 60px #27142735}
+body.merchant-active dialog::backdrop{background:#2c172c65}
+body.merchant-active #toast{position:fixed;z-index:30;right:20px;bottom:20px;background:#3e2639;color:#fff;padding:11px 15px;border-radius:9px;max-width:min(360px,calc(100% - 40px));font-size:14px;box-shadow:0 4px 14px #2d17283b}
+body.merchant-active .result-list{display:grid;gap:6px;margin-top:12px}
+body.merchant-active .result-list button{width:100%;min-height:42px;text-align:left;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:8px 10px}
+body.merchant-active .result-list button:hover{background:var(--soft)}
+body.merchant-active .line-item{display:grid;grid-template-columns:1fr 75px 36px;gap:7px;align-items:center;margin:6px 0}
+body.merchant-active .line-item .btn{padding:0}
+body.merchant-active .detail-list{display:grid;border-top:1px solid var(--line);margin-bottom:8px}
+body.merchant-active .detail-row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+body.merchant-active .stock-item img{object-fit:cover}
+body.merchant-active .sample-note{margin-top:18px;color:var(--muted);font-size:13px}
+body.merchant-active .section-gap{margin-bottom:18px}
+body.merchant-active .inline-errors{margin-top:12px}
+@media(max-width:1050px){body.merchant-active{--sidebar:206px}
+body.merchant-active>main,body.merchant-active .topbar{padding-left:23px;padding-right:23px}
+body.merchant-active .dashboard-grid{grid-template-columns:1.38fr 1fr}
+body.merchant-active .metric{padding:12px}
+body.merchant-active .metrics{gap:10px}}
+@media(max-width:850px){body.merchant-active{--sidebar:210px}
+body.merchant-active .sidebar{transform:translateX(-100%);transition:transform .18s}
+body.merchant-active .sidebar.open{transform:none}
+body.merchant-active .workspace{margin-left:0}
+body.merchant-active .menu-button{display:flex}
+body.merchant-active .topbar{height:61px}
+body.merchant-active>main{padding-top:23px}
+body.merchant-active #drawerShade{position:fixed;inset:0;background:#2f1b2b58;z-index:10}}
+@media(max-width:590px){body.merchant-active .topbar{padding:0 13px}
+body.merchant-active .top-actions{gap:7px}
+body.merchant-active .top-actions .avatar,body.merchant-active .search-button kbd,body.merchant-active .search-button>span:nth-child(2),body.merchant-active .top-shop>span:nth-child(2),body.merchant-active .crumb>span{display:none}
+body.merchant-active .search-button{min-width:36px;justify-content:center}
+body.merchant-active .top-shop{width:37px}
+body.merchant-active .crumb{gap:8px}
+body.merchant-active>main{padding:18px 12px 30px}
+body.merchant-active .page-head{align-items:flex-start;flex-direction:column;gap:11px;margin-bottom:14px}
+body.merchant-active .page-actions{width:100%}
+body.merchant-active .page-actions .btn{flex:1}
+body.merchant-active .intro-banner{min-height:145px;margin-bottom:12px}
+body.merchant-active .intro-banner .banner-text{padding:14px;max-width:80%}
+body.merchant-active .intro-banner h2{font-size:22px}
+body.merchant-active .intro-banner p{font-size:13px}
+body.merchant-active .intro-banner img{width:42%;object-position:center}
+body.merchant-active .metrics{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:12px}
+body.merchant-active .metric strong{font-size:23px}
+body.merchant-active .dashboard-grid{grid-template-columns:1fr;gap:11px;margin-bottom:11px}
+body.merchant-active .data-table td,body.merchant-active .data-table th{padding:10px 11px}
+body.merchant-active .data-table th:first-child,body.merchant-active .data-table td:first-child{padding-left:13px}
+body.merchant-active .panel-heading{padding:13px}
+body.merchant-active .filters input{min-width:130px}
+body.merchant-active .filters select{max-width:100%}
+body.merchant-active .dialog-header h2{font-size:21px}
+body.merchant-active dialog{padding:15px}
+body.merchant-active .form-grid{gap:9px}}

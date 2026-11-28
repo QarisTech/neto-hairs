@@ -4,7 +4,7 @@
     "key": "announcement",
     "label": "Announcement",
     "default": "A little luxury. A whole new you.",
-    "selector": ".announcement",
+    "selector": ".announcement-track",
     "mode": "first",
     "max": 250
   },
@@ -13,7 +13,7 @@
     "key": "announcementDetail",
     "label": "Announcement second phrase",
     "default": "Discover Neto Hairs",
-    "selector": ".announcement>span",
+    "selector": ".announcement-track>span",
     "mode": "text",
     "max": 250
   },
@@ -39,7 +39,7 @@
     "group": "Header & navigation",
     "key": "locale",
     "label": "Location and currency label",
-    "default": "Nigeria / NGN \u20a6",
+    "default": "NGN ₦",
     "selector": ".locale,.footer-top>span",
     "mode": "text",
     "max": 250
@@ -138,8 +138,8 @@
     "group": "Ribbon & section links",
     "key": "careLink",
     "label": "Care guide link",
-    "default": "Explore the care guide",
-    "selector": ".care-heading .text-link",
+    "default": "Shop hair care",
+    "selector": ".care-heading>a.button",
     "mode": "first",
     "max": 250
   },
@@ -327,8 +327,8 @@
     "group": "Product details & shopping bag",
     "key": "addToBag",
     "label": "Add button",
-    "default": "Add to bag",
-    "selector": "#add",
+    "default": "Add to cart",
+    "selector": "#add>span",
     "mode": "first",
     "max": 250
   },
@@ -346,7 +346,7 @@
     "key": "productInfoTitle",
     "label": "Product information heading",
     "default": "Product information",
-    "selector": ".product-dialog-copy>details>summary",
+    "selector": ".product-dialog-copy:not([data-product-page])>details>summary",
     "mode": "text",
     "max": 250
   },
@@ -355,7 +355,7 @@
     "key": "productInfo",
     "label": "Product information text",
     "default": "Hair type, cap construction, density and stock can be confirmed with Neto Hairs.",
-    "selector": ".product-dialog-copy>details>p",
+    "selector": ".product-dialog-copy:not([data-product-page])>details>p",
     "mode": "text",
     "max": 1000
   },
@@ -462,7 +462,7 @@
     "group": "Enquiry & checkout labels",
     "key": "enquiryTitle",
     "label": "Enquiry heading",
-    "default": "Let\u2019s find your hair.",
+    "default": "Let’s find your hair.",
     "selector": "#enquiry-title",
     "mode": "text",
     "max": 250
@@ -499,7 +499,7 @@
     "key": "checkoutReady",
     "label": "Available checkout button",
     "default": "Checkout securely",
-    "selector": ".checkout-launch:not(:disabled)",
+    "selector": ".checkout-launch[data-checkout-mode=\"online\"]",
     "mode": "text",
     "max": 250
   },
@@ -533,7 +533,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "enquiryProductid",
-    "label": "Enquiry \u2014 Style",
+    "label": "Enquiry — Style",
     "default": "Style",
     "selector": "#enquiry-form [name=\"productId\"]",
     "mode": "label",
@@ -542,7 +542,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "enquiryName",
-    "label": "Enquiry \u2014 Your name",
+    "label": "Enquiry — Your name",
     "default": "Your name",
     "selector": "#enquiry-form [name=\"name\"]",
     "mode": "label",
@@ -551,7 +551,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "enquiryEmail",
-    "label": "Enquiry \u2014 Email",
+    "label": "Enquiry — Email",
     "default": "Email",
     "selector": "#enquiry-form [name=\"email\"]",
     "mode": "label",
@@ -560,7 +560,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "enquiryPhone",
-    "label": "Enquiry \u2014 Phone",
+    "label": "Enquiry — Phone",
     "default": "Phone",
     "selector": "#enquiry-form [name=\"phone\"]",
     "mode": "label",
@@ -569,7 +569,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "enquiryMessage",
-    "label": "Enquiry \u2014 How can we help?",
+    "label": "Enquiry — How can we help?",
     "default": "How can we help?",
     "selector": "#enquiry-form [name=\"message\"]",
     "mode": "label",
@@ -578,7 +578,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "enquiryConsent",
-    "label": "Enquiry \u2014 I agree to Neto Hairs contacting me about this enquiry.",
+    "label": "Enquiry — I agree to Neto Hairs contacting me about this enquiry.",
     "default": "I agree to Neto Hairs contacting me about this enquiry.",
     "selector": "#enquiry-form [name=\"consent\"]",
     "mode": "label",
@@ -587,7 +587,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "checkoutName",
-    "label": "Checkout \u2014 Full name",
+    "label": "Checkout — Full name",
     "default": "Full name",
     "selector": "#checkout-form [name=\"name\"]",
     "mode": "label",
@@ -596,7 +596,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "checkoutEmail",
-    "label": "Checkout \u2014 Email",
+    "label": "Checkout — Email",
     "default": "Email",
     "selector": "#checkout-form [name=\"email\"]",
     "mode": "label",
@@ -605,7 +605,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "checkoutPhone",
-    "label": "Checkout \u2014 Phone",
+    "label": "Checkout — Phone",
     "default": "Phone",
     "selector": "#checkout-form [name=\"phone\"]",
     "mode": "label",
@@ -614,7 +614,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "checkoutLine",
-    "label": "Checkout \u2014 Street address",
+    "label": "Checkout — Street address",
     "default": "Street address",
     "selector": "#checkout-form [name=\"line\"]",
     "mode": "label",
@@ -623,7 +623,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "checkoutState",
-    "label": "Checkout \u2014 State",
+    "label": "Checkout — State",
     "default": "State",
     "selector": "#checkout-form [name=\"state\"]",
     "mode": "label",
@@ -632,7 +632,7 @@
   {
     "group": "Enquiry & checkout labels",
     "key": "checkoutCity",
-    "label": "Checkout \u2014 City",
+    "label": "Checkout — City",
     "default": "City",
     "selector": "#checkout-form [name=\"city\"]",
     "mode": "label",
@@ -772,9 +772,9 @@
   {
     "key": "whatsappSubmit",
     "label": "WhatsApp order submit",
-    "selector": ".whatsapp-order-form button",
+    "selector": ".whatsapp-order-form button>span",
     "mode": "text",
-    "default": "Continue to WhatsApp",
+    "default": "Continue on WhatsApp",
     "max": 250,
     "group": "Store interface"
   },
@@ -1030,5 +1030,563 @@
     "default": "Expired",
     "max": 100,
     "group": "Customer pages"
+  },
+  {
+    "group": "Customer reviews",
+    "key": "reviewsTitle",
+    "label": "Reviews heading",
+    "default": "What customers are saying",
+    "selector": "#reviews-title",
+    "mode": "text",
+    "max": 150
+  },
+  {
+    "group": "Customer reviews",
+    "key": "reviewsIntro",
+    "label": "Reviews introduction",
+    "default": "Your experience matters to us.",
+    "selector": "#reviews-intro",
+    "mode": "text",
+    "max": 350
+  },
+  {
+    "group": "Customer reviews",
+    "key": "reviewQuote1",
+    "label": "Customer review 1 — real quotation only",
+    "default": "[Add a real customer review from Instagram here.]",
+    "selector": "#review-quote1",
+    "mode": "text",
+    "max": 1000
+  },
+  {
+    "group": "Customer reviews",
+    "key": "reviewName1",
+    "label": "Customer review 1 — display name",
+    "default": "[Customer name]",
+    "selector": "#review-name1",
+    "mode": "text",
+    "max": 100
+  },
+  {
+    "group": "Customer reviews",
+    "key": "reviewQuote2",
+    "label": "Customer review 2 — real quotation only",
+    "default": "[Add a real customer review from Instagram here.]",
+    "selector": "#review-quote2",
+    "mode": "text",
+    "max": 1000
+  },
+  {
+    "group": "Customer reviews",
+    "key": "reviewName2",
+    "label": "Customer review 2 — display name",
+    "default": "[Customer name]",
+    "selector": "#review-name2",
+    "mode": "text",
+    "max": 100
+  },
+  {
+    "group": "Customer reviews",
+    "key": "reviewQuote3",
+    "label": "Customer review 3 — real quotation only",
+    "default": "[Add a real customer review from Instagram here.]",
+    "selector": "#review-quote3",
+    "mode": "text",
+    "max": 1000
+  },
+  {
+    "group": "Customer reviews",
+    "key": "reviewName3",
+    "label": "Customer review 3 — display name",
+    "default": "[Customer name]",
+    "selector": "#review-name3",
+    "mode": "text",
+    "max": 100
+  },
+  {
+    "group": "Shop homepage",
+    "key": "referencePromoKicker",
+    "label": "Promotion label",
+    "default": "Your next look",
+    "selector": ".promo-secondary small",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "group": "Shop homepage",
+    "key": "referencePromoTitle",
+    "label": "Promotion headline",
+    "default": "Find your kind of beautiful.",
+    "selector": ".promo-secondary h2",
+    "mode": "text",
+    "max": 150
+  },
+  {
+    "group": "Shop homepage",
+    "key": "referencePromoButton",
+    "label": "Promotion button",
+    "default": "Explore the wigs",
+    "selector": ".promo-button-label",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "group": "Shop homepage",
+    "key": "reviewInvite",
+    "label": "Review invitation",
+    "default": "Bought a look you love? We’d love to hear from you.",
+    "selector": ".review-invitation>p",
+    "mode": "text",
+    "max": 350
+  },
+  {
+    "group": "Shop homepage",
+    "key": "reviewButton",
+    "label": "Review button",
+    "default": "Share your experience",
+    "selector": ".review-invitation>a",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "group": "Shop homepage",
+    "key": "footerShop",
+    "label": "Footer shop heading",
+    "default": "Shop",
+    "selector": ".footer-links-grid details:nth-child(1)>summary",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "group": "Shop homepage",
+    "key": "footerHelp",
+    "label": "Footer help heading",
+    "default": "Help with your hair",
+    "selector": ".footer-links-grid details:nth-child(2)>summary",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "group": "Shop homepage",
+    "key": "footerContact",
+    "label": "Footer contact heading",
+    "default": "Let’s find your look",
+    "selector": ".footer-links-grid details:nth-child(3)>summary",
+    "mode": "text",
+    "max": 100
+  },
+  {
+    "group": "Shop homepage",
+    "key": "footerContactText",
+    "label": "Footer contact text",
+    "default": "Not sure which hair to choose? We’re happy to help.",
+    "selector": ".footer-links-grid details:nth-child(3)>p",
+    "mode": "text",
+    "max": 350
+  },
+  {
+    "group": "Contact & social links",
+    "key": "socialInstagramUrl",
+    "label": "Instagram profile URL (https://…)",
+    "default": "",
+    "selector": "",
+    "mode": "text",
+    "max": 250
+  },
+  {
+    "group": "Contact & social links",
+    "key": "socialTiktokUrl",
+    "label": "TikTok profile URL (https://…)",
+    "default": "",
+    "selector": "",
+    "mode": "text",
+    "max": 250
+  },
+  {
+    "group": "Product page delivery",
+    "key": "deliveryTimeframeTitle",
+    "label": "Delivery heading",
+    "default": "DELIVERY TIMEFRAME:",
+    "selector": "",
+    "mode": "text",
+    "max": 70
+  },
+  {
+    "group": "Product page delivery",
+    "key": "deliveryTimeframeIntro",
+    "label": "Delivery introduction",
+    "default": "Your next look is on its way. Thank you for your patience while we prepare your order.",
+    "selector": "",
+    "mode": "text",
+    "max": 250
+  },
+  {
+    "group": "Product page delivery",
+    "key": "deliveryWithinAbuja",
+    "label": "Within Abuja timeframe",
+    "default": "1–4 business days",
+    "selector": "",
+    "mode": "text",
+    "max": 100
+  },
+  {
+    "group": "Product page delivery",
+    "key": "deliveryOutsideAbuja",
+    "label": "Outside Abuja timeframe",
+    "default": "5–7 business days",
+    "selector": "",
+    "mode": "text",
+    "max": 100
+  },
+  {
+    "group": "Product page delivery",
+    "key": "deliveryOutsideNigeria",
+    "label": "Outside Nigeria timeframe",
+    "default": "5–10 business days",
+    "selector": "",
+    "mode": "text",
+    "max": 100
+  },
+  {
+    "key": "drawerLink0",
+    "label": "Home menu label",
+    "selector": "#shop-drawer nav a:nth-child(1)",
+    "default": "Home",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "drawerLink1",
+    "label": "Shop menu label",
+    "selector": "#shop-drawer nav a:nth-child(2)",
+    "default": "Shop",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "drawerLink2",
+    "label": "About us menu label",
+    "selector": "#shop-drawer nav a:nth-child(3)",
+    "default": "About us",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "drawerLink3",
+    "label": "Our blog menu label",
+    "selector": "#shop-drawer nav a:nth-child(4)",
+    "default": "Our blog",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "drawerLink4",
+    "label": "Contact us menu label",
+    "selector": "#shop-drawer nav a:nth-child(5)",
+    "default": "Contact us",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink1_0",
+    "label": "All wigs footer label",
+    "selector": ".footer-links-grid details:nth-child(1)>a:nth-of-type(1)",
+    "default": "All wigs",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink1_1",
+    "label": "Bone straight footer label",
+    "selector": ".footer-links-grid details:nth-child(1)>a:nth-of-type(2)",
+    "default": "Bone straight",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink1_2",
+    "label": "Bob curls footer label",
+    "selector": ".footer-links-grid details:nth-child(1)>a:nth-of-type(3)",
+    "default": "Bob curls",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink1_3",
+    "label": "Hair care footer label",
+    "selector": ".footer-links-grid details:nth-child(1)>a:nth-of-type(4)",
+    "default": "Hair care",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink1_4",
+    "label": "Buy gift card footer label",
+    "selector": ".footer-links-grid details:nth-child(1)>a:nth-of-type(5)",
+    "default": "Buy gift card",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink2_0",
+    "label": "Our blog footer label",
+    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(1)",
+    "default": "Our blog",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink2_1",
+    "label": "Contact us footer label",
+    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(2)",
+    "default": "Contact us",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink2_2",
+    "label": "Terms & conditions footer label",
+    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(3)",
+    "default": "Terms & conditions",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink2_3",
+    "label": "Privacy policy footer label",
+    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(4)",
+    "default": "Privacy policy",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink2_4",
+    "label": "Acceptable use footer label",
+    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(5)",
+    "default": "Acceptable use",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink2_5",
+    "label": "Ask us on WhatsApp footer label",
+    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(6)",
+    "default": "Ask us on WhatsApp",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "footerLink3_0",
+    "label": "Talk to Neto Hairs footer label",
+    "selector": ".footer-links-grid details:nth-child(3)>a:nth-of-type(1)",
+    "default": "Talk to Neto Hairs",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 250
+  },
+  {
+    "key": "reviewKicker",
+    "label": "Review introduction label",
+    "selector": "#reviews-kicker",
+    "default": "The Neto Hairs experience",
+    "mode": "text",
+    "group": "Customer reviews",
+    "max": 250
+  },
+  {
+    "key": "reviewPlaceholder",
+    "label": "Review placeholder badge",
+    "selector": ".review-placeholder-label",
+    "default": "Review placeholder",
+    "mode": "text",
+    "group": "Customer reviews",
+    "max": 250
+  },
+  {
+    "key": "readGuide",
+    "label": "Read guide button",
+    "selector": "",
+    "default": "Read guide",
+    "mode": "text",
+    "group": "Care guide",
+    "max": 250
+  },
+  {
+    "key": "readBlog",
+    "label": "Read blog button",
+    "selector": "#read-blog-link",
+    "default": "Read our blog",
+    "mode": "text",
+    "group": "Care guide",
+    "max": 250
+  },
+  {
+    "key": "modelShopButton",
+    "label": "Video product button",
+    "selector": ".model-buy",
+    "default": "Shop this look",
+    "mode": "text",
+    "group": "Videos",
+    "max": 250
+  },
+  {
+    "key": "modelEmpty",
+    "label": "Empty video slot message",
+    "selector": "",
+    "default": "Model videos coming soon",
+    "mode": "text",
+    "group": "Videos",
+    "max": 250
+  },
+  {
+    "key": "modelMore",
+    "label": "Additional video slot message",
+    "selector": "",
+    "default": "More model videos coming soon",
+    "mode": "text",
+    "group": "Videos",
+    "max": 250
+  },
+  {
+    "key": "extraCategoryLabel",
+    "label": "Additional categories heading",
+    "selector": "",
+    "default": "Additional categories",
+    "mode": "text",
+    "group": "Category tiles",
+    "max": 250
+  },
+  {
+    "key": "promoFirstLabel",
+    "label": "First banner accessibility label",
+    "selector": "",
+    "default": "Show first banner",
+    "mode": "text",
+    "group": "Header & navigation",
+    "max": 250
+  },
+  {
+    "key": "promoSecondLabel",
+    "label": "Second banner accessibility label",
+    "selector": "",
+    "default": "Show second banner",
+    "mode": "text",
+    "group": "Header & navigation",
+    "max": 250
+  },
+  {
+    "key": "headerSearchCategoryAll",
+    "group": "Header search categories",
+    "label": "All search label",
+    "default": "All",
+    "selector": "#header-category option[value=\"\"]",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "key": "headerSearchCategorywigs",
+    "group": "Header search categories",
+    "label": "All wigs search label",
+    "default": "All wigs",
+    "selector": "#header-category option[value=\"wigs\"]",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "key": "headerSearchCategorybone_straight",
+    "group": "Header search categories",
+    "label": "Bone straight search label",
+    "default": "Bone straight",
+    "selector": "#header-category option[value=\"bone-straight\"]",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "key": "headerSearchCategorybob_wigs",
+    "group": "Header search categories",
+    "label": "Bob wigs search label",
+    "default": "Bob wigs",
+    "selector": "#header-category option[value=\"bob-wigs\"]",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "key": "headerSearchCategorybob_curls",
+    "group": "Header search categories",
+    "label": "Bob curls search label",
+    "default": "Bob curls",
+    "selector": "#header-category option[value=\"bob-curls\"]",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "key": "headerSearchCategorywaves",
+    "group": "Header search categories",
+    "label": "Waves search label",
+    "default": "Waves",
+    "selector": "#header-category option[value=\"waves\"]",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "key": "headerSearchCategorycurls",
+    "group": "Header search categories",
+    "label": "Curls search label",
+    "default": "Curls",
+    "selector": "#header-category option[value=\"curls\"]",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "key": "headerSearchCategoryhair_care",
+    "group": "Header search categories",
+    "label": "Hair care search label",
+    "default": "Hair care",
+    "selector": "#header-category option[value=\"hair-care\"]",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "key": "drawerBrand",
+    "group": "Header & navigation",
+    "label": "Menu brand text",
+    "default": "NETO HAIRS",
+    "selector": "#shop-drawer .drawer-heading>strong",
+    "mode": "text",
+    "max": 100
+  },
+  {
+    "key": "productCardButton",
+    "group": "Product collection text",
+    "label": "Product card button text",
+    "default": "Add to bag",
+    "selector": ".reference-add",
+    "mode": "text",
+    "max": 80
+  },
+  {
+    "key": "careClose",
+    "group": "Care guide",
+    "label": "Close care guide button",
+    "default": "Close",
+    "selector": ".care-article-dialog button",
+    "mode": "text",
+    "max": 80
   }
 ]

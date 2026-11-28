@@ -1,3 +1,5 @@
+/* Hallmark · existing Neto storefront polish; surface: absolute; preserve user palette and layout. */
+@import url("storefront-tokens.css");
 /* Motion supports the supplied pink editorial reference. */
 :root{--motion-ease:cubic-bezier(.16,1,.3,1);--motion-clear:transparent;--motion-mask:#000;--motion-mask-08:#00000014;--motion-mask-30:#0000004d;--motion-mask-65:#000000a6;--motion-mask-90:#000000e6;--carousel-fade-width:clamp(10px,1.3vw,18px);--motion-blush:#fff5f8;--motion-pink:#ffb6c1;--motion-rose:#d6336c;--motion-shadow:#43162720}
 /* Full-width masked loops keep the compact product pictures unboxed. */
