@@ -150,3 +150,22 @@ Square catalogue frames replace the tall 2:3 product frames. Photos use contain 
 
 ## Latest compact shop preview
 See `docs/COMPACT_SHOP_HANDOVER.md` for the smaller aligned tiles, price boxes, dedicated Client Cam, editable logo/footer, removed sections and the saved restore point. The footer information block and carousel pause button described in older notes are retired in this version. The owner can edit all remaining homepage imagery and text in the existing editor, with product information managed in Products & stock.
+
+
+### Mobile shopping and articles
+
+The build now generates product.html, cart.html and checkout.html. Product choices use the real catalogue options; the cart persists between pages. WhatsApp checkout remains available with customer/address details and consent. Paystack stays disabled until the existing payment configuration is completed.
+
+In the dashboard, open **Blog articles**, select **Write article**, choose/upload a cover photo and save as draft or published. Published articles appear in the homepage tips section and on blog.html; archived articles are hidden. Article text is plain text with paragraph breaks. The blog table is added automatically by the existing additive schema initialization; do not reset the database. Existing environment variables and Cloudinary storage settings are retained.
+
+
+Product pages use full-width mobile option controls with keyboard-accessible menus, real category links and product sharing. Delivery timeframes use the Abuja wording supplied by the owner and can be edited in Homepage → Website text → Product page delivery. Recommendations use existing published catalogue products and exclude products already in the bag. The checkout summary uses real selected variants and quantities; delivery fees and payment configuration are unchanged.
+
+
+Branding: the header and footer use the uploaded logo main.zip / 4.png artwork. The web asset preserves the original mark, scaled for screen use. Its original flat background is keyed out by an SVG colour matrix and the mark is rendered in the owner-requested raspberry #BB1450; the logo is not regenerated or typeset. Sharing brand icons are from Simple Icons (CC0). The Nigerian flag is an SVG so it does not depend on emoji font support.
+
+
+Checkout presentation: while CHECKOUT_ENABLED is false and WhatsApp is enabled, customers see only Continue on WhatsApp; unavailable Paystack choices are not displayed. The online checkout integration remains intact for later activation. This package includes all current merchant dashboard modules, not only storefront files.
+
+
+The final homepage content controls and placeholder-review workflow are documented in docs/HOMEPAGE_EDITING.md. The installed Hallmark review, fixes, retained brand decisions and verification limits are recorded in docs/HALLMARK_REVIEW.md.
