@@ -10,7 +10,7 @@ function stepSlider(rail,interval=4600){
  function instant(left){const snap=rail.style.scrollSnapType,behavior=rail.style.scrollBehavior;rail.style.scrollSnapType='none';rail.style.scrollBehavior='auto';rail.scrollLeft=left;requestAnimationFrame(()=>{rail.style.scrollSnapType=snap;rail.style.scrollBehavior=behavior})}
  function measure(){const first=originals()[0];return first?first.getBoundingClientRect().width+(parseFloat(getComputedStyle(rail).columnGap)||parseFloat(getComputedStyle(rail).gap)||0):0}
  function finish(){if(!busy)return;clearTimeout(settleTimer);rail.removeEventListener('scrollend',finish);const first=originals()[0],buffer=rail.querySelector('[data-loop-buffer]');if(!first||!buffer){busy=false;return}const step=measure(),left=rail.scrollLeft;rail.append(first);buffer.remove();instant(Math.max(0,left-step));busy=false;rail.dispatchEvent(new Event('neto:loop-step'))}
- function advance(){if(busy||reduced()||document.hidden||!visible||hover||Date.now()<pausedUntil||rail.contains(document.activeElement)||[...rail.querySelectorAll('video')].some(v=>!v.paused&&!v.ended))return;
+ function advance(){if(busy||reduced()||document.hidden||!visible||hover||Date.now()<pausedUntil||rail.contains(document.activeElement)||[...rail.querySelectorAll('video')].some(v=>!v.paused&&!v.ended&&!(v.dataset.modelPreview==='true'&&v.muted)))return;
  const items=originals(),step=measure();if(items.length<2||step<1)return;
  // Move already-passed cards behind the current viewport after a manual swipe.
  const passed=Math.min(items.length-1,Math.floor(rail.scrollLeft/step));if(passed){const left=rail.scrollLeft;items.slice(0,passed).forEach(node=>rail.append(node));instant(left-passed*step)}

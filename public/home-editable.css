@@ -1,3 +1,4 @@
+/* Hallmark · dropped /acceptable-use.html, /shop.html?category=bob-curls, https://wa.me/2348134602078 · The owner replaced the footer with Shop, Help and About groups; these pages remain available through the shop, policies and social contact controls. */
 /* Hallmark · dismissed 3 · equal product image tiles are requested for the Neto catalogue; these are product images rather than decorative icon tiles */
 /* Hallmark · answered F15 · category tiles, product grids and reviews retain their different content densities and established gaps in this reference polish */
 /* Hallmark · surface: absolute · nav: user reference menu beside Neto wordmark · footer: user reference shop and contact links */
@@ -7,7 +8,93 @@
 @import url("storefront-tokens.css");
 /* Hallmark · checked: 2026-11-28 · genre: editorial (inferred) · built: the project · redesign: polish · v2.0.0 */
 /* Preserve Neto's requested pure-white surfaces, raspberry branding and reference storefront layout. Static findings are recorded in docs/HALLMARK_REVIEW.md; browser checks are unavailable. */
-:root{--store-paper:#fff;--store-ink:#24151d;--store-accent:#bb1450;--store-soft:#f6f3f5;--store-border:#e5dee2;--store-muted:#6f626b;--store-font:Inter,Arial,sans-serif;--store-logo-width:86px;--store-logo-height:49px;--store-footer-logo-width:110px;--store-footer-logo-height:62px}
+:root{--store-video-control:#24151d66;--store-paper:#fff;--store-ink:#24151d;--store-accent:#bb1450;--store-soft:#f6f3f5;--store-border:#e5dee2;--store-muted:#6f626b;--store-font:Inter,Arial,sans-serif;--store-logo-width:100px;--store-logo-height:56px;--store-footer-logo-width:110px;--store-footer-logo-height:62px}
 html,body{overflow-x:clip}.reference-shop h1,.reference-shop h2{overflow-wrap:break-word;min-width:0}.reference-shop .masthead.container{height:74px}.reference-shop .masthead>.brand{height:52px;min-width:var(--store-logo-width)}.reference-shop .masthead>.brand>.neto-wordmark,.reference-shop .masthead>.brand>.brand-logo-image{width:var(--store-logo-width);height:var(--store-logo-height);max-width:var(--store-logo-width);max-height:var(--store-logo-height)}.reference-shop .footer-brand>.neto-wordmark,.reference-shop .footer-brand>.brand-logo-image{width:var(--store-footer-logo-width);height:var(--store-footer-logo-height);max-width:var(--store-footer-logo-width);max-height:var(--store-footer-logo-height);object-fit:contain}.reference-shop .review-rail{display:flex;justify-content:flex-start;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 15px}.reference-shop .review-card{flex:0 0 calc((100% - 40px)/3);min-width:0;scroll-snap-align:start;padding:26px 24px;border:1px solid var(--store-border);border-radius:7px;background:var(--store-paper);color:var(--store-ink);box-sizing:border-box}.review-placeholder-label{display:block;margin-bottom:14px;font:400 12px/1.5 var(--store-font);color:var(--store-muted)}.reference-shop .review-card blockquote{font:400 15px/1.8 var(--store-font);color:var(--store-ink);margin:0 0 16px}.reference-shop .review-card>p{font:500 13px/1.5 var(--store-font);color:var(--store-muted);margin:0}.review-customer-photo{width:100%;height:180px;object-fit:contain;border-radius:5px;margin-bottom:18px}.reference-shop #reviews-kicker{font:400 14px/1.5 var(--store-font);letter-spacing:0;text-transform:none;color:var(--store-muted);margin-bottom:12px}.reference-shop .promo-secondary small{font:400 12px/1.5 var(--store-font);letter-spacing:0;text-transform:none}.reference-shop .promo-secondary small:empty{display:none}.reference-shop .promo-model-group>video{width:100%;height:100%;object-fit:contain}.reference-shop :is(a,button,input,select,textarea,summary):focus-visible{outline:2px solid var(--store-accent);outline-offset:3px}.reference-shop .product-name button{font-size:14px}.reference-shop #add:disabled{background:var(--store-soft);border-color:var(--store-border);color:var(--store-muted);cursor:not-allowed;opacity:1}.reference-shop .header-search input{min-width:0}.reference-shop .reference-product-category{font-size:12px;text-transform:none;letter-spacing:0}.reference-shop .clientcam-empty{color:var(--store-ink)}
 @media(max-width:600px){:root{--store-logo-width:76px;--store-logo-height:43px}.reference-shop .masthead.container{height:70px}.reference-shop .review-rail{gap:14px;scroll-padding:16px}.reference-shop .review-card{flex-basis:86%;padding:24px 20px}.reference-shop .review-card blockquote{font-size:15px}.reference-shop .product-name button{font-size:14px}.reference-shop .reference-add{font-size:13px}.reference-shop .review-rail::-webkit-scrollbar{height:3px}.reference-shop .review-rail::-webkit-scrollbar-thumb{background:var(--store-border)}}
 @media(prefers-reduced-motion:reduce){.reference-shop .review-rail{scroll-behavior:auto}}
+/* Reference recording: upright model videos with a small product pill over each video. */
+.reference-shop #clientcam{padding:44px 0;background:var(--store-paper)}
+.reference-shop #clientcam .story-layout{display:flex;flex-direction:column;align-items:stretch;gap:22px}
+.reference-shop #clientcam .story-copy{order:-1;width:100%;max-width:none;text-align:left;padding:0}
+.reference-shop #clientcam-title{font:500 24px/1.3 var(--store-font);margin:0 0 9px}
+.reference-shop #clientcam-intro{font:400 14px/1.6 var(--store-font);color:var(--store-muted);max-width:530px;margin:0}
+.reference-shop #clientcam .story-copy>:is(a,button),.reference-shop #clientcam-caption{display:none!important}
+.reference-shop #clientcam .clientcam-feature{width:100%;max-width:none;margin:0}
+.reference-shop .model-video-rail{gap:16px;padding:0;scrollbar-width:none}
+.reference-shop .model-video-rail::-webkit-scrollbar{display:none}
+.reference-shop .model-look{flex:0 0 calc((100% - 48px)/4);max-width:none;aspect-ratio:9/16;max-height:none;border-radius:7px;transform:none;background:var(--store-soft)}
+.reference-shop .model-look .model-buy{bottom:18px;left:50%;padding:9px 22px;min-height:36px;min-width:82px;border:1px solid var(--store-paper);border-radius:999px;box-shadow:none;background:var(--store-accent);color:var(--store-paper);font:500 12px/1.2 var(--store-font)}
+.reference-shop .model-look .model-play,.reference-shop .model-look .model-sound{position:absolute;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:var(--store-video-control);color:var(--store-paper);padding:13px;cursor:pointer}
+.reference-shop .model-sound{top:2px;right:2px}
+.reference-shop .model-play{top:50%;left:50%;transform:translate(-50%,-50%)}
+.reference-shop .model-play[data-playing=true]{opacity:0}
+.reference-shop .model-look:hover .model-play,.reference-shop .model-play:focus-visible{opacity:1}
+.reference-shop .model-play svg,.reference-shop .model-sound svg{width:100%;height:100%;fill:currentColor}
+.reference-shop .model-sound[aria-pressed=true] .model-sound-off{display:none}
+.reference-shop .model-placeholder{display:grid;place-items:center;text-align:center;padding:20px;font:400 14px/1.5 var(--store-font);color:var(--store-muted)}
+/* Restore the original wide hero heights from reference-home.css: 300px desktop,
+   210px tablet, 174px phone. Keep the requested single full-width artwork and uploads. */
+.reference-shop .hero-photo{inset:0!important;width:100%!important;height:100%!important;max-width:none;transform:none}
+.reference-shop .hero-photo>img,.reference-shop .hero-photo>video{width:100%;height:100%;object-fit:cover!important;object-position:center!important;transform:none;border-radius:0}
+.reference-shop .hero-image-only .hero-content{display:none}
+/* Review cards follow the supplied reference; bracketed content stays visibly marked. */
+.reference-shop .customer-reviews{padding:58px 0 50px;border-top:1px solid var(--store-border)}
+.reference-shop .customer-reviews .section-intro{text-align:center;margin-bottom:40px}
+.reference-shop #reviews-kicker{display:block;color:var(--store-accent);margin:0 0 15px}
+.reference-shop #reviews-title{font:500 clamp(24px,3vw,38px)/1.25 var(--store-font);margin:0 0 20px}
+.reference-shop #reviews-intro{color:var(--store-muted);font-size:16px}
+.reference-shop .review-rail{gap:20px;align-items:stretch;padding:4px 0 22px}
+.reference-shop .review-card{border-radius:18px;padding:26px 24px;display:flex;flex-direction:column}
+.reference-shop .review-stars{color:var(--store-accent);margin:0 0 20px}
+.reference-shop .review-stars svg{display:block;width:110px;height:20px;fill:currentColor}
+.reference-shop .review-card blockquote{font-size:16px;line-height:1.75;margin:0 0 24px;flex:1}
+.reference-shop .review-person{border-top:1px solid var(--store-border);padding-top:16px}
+.reference-shop .review-person p{margin:0;font:600 16px/1.5 var(--store-font)}
+.reference-shop .review-person .review-location{font-weight:400;color:var(--store-muted);font-size:14px;margin-top:3px}
+.reference-shop .review-invitation{text-align:center;margin-top:18px}
+.reference-shop .review-invitation>p{font-size:14px;color:var(--store-muted)}
+/* Three footer groups; mobile accords independently and keeps links in two columns. */
+.reference-shop .footer-links-grid{padding:0;margin:0 0 30px;border:0;gap:40px}
+.reference-shop .footer-links-grid>details{padding:0;margin:0;border:0}
+.reference-shop .footer-links-grid>details[open]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;align-content:start}
+.reference-shop .footer-links-grid summary{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;font:600 18px/1.4 var(--store-font);padding:0 0 18px;margin-bottom:16px;border-bottom:1px solid var(--store-border);cursor:pointer;list-style:none}
+.reference-shop .footer-links-grid summary::-webkit-details-marker{display:none}
+.reference-shop .footer-links-grid summary::after{content:'';width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-right:4px}
+.reference-shop .footer-links-grid details[open] summary::after{transform:rotate(225deg)}
+.reference-shop .footer-links-grid details>a{font:400 14px/1.6 var(--store-font);margin:0 0 14px;color:var(--store-ink)}
+.reference-shop .footer-links-grid details:not([open])>a{display:none}
+.reference-shop footer .contact-socials{display:flex;gap:12px;margin:26px 0 30px}
+.reference-shop footer .contact-socials>:is(a,button){width:48px;height:48px;border:1px solid var(--store-border);color:var(--store-ink);background:var(--store-paper)}
+.reference-shop .masthead.container{align-items:center;gap:10px}
+.reference-shop .masthead>.brand{display:flex;align-items:center;justify-content:flex-start;padding:0;align-self:center;line-height:1}
+@media(max-width:900px){.reference-shop .model-look{flex-basis:calc((100% - 32px)/3)}}
+@media(max-width:600px){
+ :root{--store-logo-width:92px;--store-logo-height:52px}
+ .reference-shop .masthead>.brand{height:54px}
+ .reference-shop #clientcam{padding:32px 0 28px}
+ .reference-shop #clientcam .container{width:calc(100% - 36px)}
+ .reference-shop #clientcam .story-layout{gap:20px}
+ .reference-shop #clientcam-title{font-size:20px;margin-bottom:8px}
+ .reference-shop #clientcam-intro{font-size:13px;line-height:1.5;max-width:320px}
+ .reference-shop .model-video-rail{gap:12px}
+ .reference-shop .model-look{flex:0 0 calc((100% - 12px)/2);max-width:calc((100% - 12px)/2);aspect-ratio:9/16;border-radius:7px}
+ .reference-shop .model-look .model-buy{font-size:11px;min-height:34px;min-width:76px;padding:8px 19px;bottom:14px}
+ .reference-shop .review-card{flex-basis:90%;padding:26px 22px;border-radius:18px}
+ .reference-shop .customer-reviews{padding:44px 0 40px}
+ .reference-shop .customer-reviews .section-intro{margin-bottom:30px}
+ .reference-shop .footer-links-grid{display:block;margin-bottom:28px}
+ .reference-shop .footer-links-grid>details{margin:0 0 25px}
+ .reference-shop .footer-links-grid summary{font-size:20px;padding:0 0 17px;margin-bottom:18px}
+ .reference-shop .footer-links-grid details>a{font-size:14px;margin-bottom:15px}
+}
+@media(prefers-reduced-motion:reduce){.reference-shop .model-video-rail{scroll-behavior:auto}.reference-shop .model-play{opacity:1}}
+
+.reference-shop .review-stars[hidden]{display:none}
+
+/* User reference: a diagonal stock ribbon across the product photograph. */
+.reference-shop .product-photo,.reference-shop .recommendation-photo{position:relative;overflow:hidden}
+.reference-shop .recommendation-photo{display:block;border-radius:7px}
+.reference-shop .recommendation-photo>img{display:block;width:100%}
+.reference-shop .sold-out-ribbon{position:absolute;z-index:3;left:-8%;bottom:20%;width:116%;display:block;padding:7px 5px;transform:rotate(-11deg);background:var(--store-accent);color:var(--store-paper);font:600 12px/1.2 var(--store-font);letter-spacing:.08em;text-align:center;pointer-events:none;box-shadow:0 2px 5px var(--store-video-control)}
+.reference-shop [data-stock-state="sold-out"] .product-add{display:none}
+@media(max-width:600px){.reference-shop .sold-out-ribbon{font-size:11px;padding:6px 4px}}
