@@ -409,7 +409,7 @@
     "key": "removeItem",
     "label": "Remove item button",
     "default": "Remove",
-    "selector": ".remove-item",
+    "selector": ".remove-item>.remove-label",
     "mode": "text",
     "max": 250
   },
@@ -1161,7 +1161,7 @@
     "group": "Shop homepage",
     "key": "footerHelp",
     "label": "Footer help heading",
-    "default": "Help with your hair",
+    "default": "Help",
     "selector": ".footer-links-grid details:nth-child(2)>summary",
     "mode": "text",
     "max": 80
@@ -1170,19 +1170,10 @@
     "group": "Shop homepage",
     "key": "footerContact",
     "label": "Footer contact heading",
-    "default": "Let’s find your look",
+    "default": "About",
     "selector": ".footer-links-grid details:nth-child(3)>summary",
     "mode": "text",
     "max": 100
-  },
-  {
-    "group": "Shop homepage",
-    "key": "footerContactText",
-    "label": "Footer contact text",
-    "default": "Not sure which hair to choose? We’re happy to help.",
-    "selector": ".footer-links-grid details:nth-child(3)>p",
-    "mode": "text",
-    "max": 350
   },
   {
     "group": "Contact & social links",
@@ -1293,114 +1284,6 @@
     "max": 250
   },
   {
-    "key": "footerLink1_0",
-    "label": "All wigs footer label",
-    "selector": ".footer-links-grid details:nth-child(1)>a:nth-of-type(1)",
-    "default": "All wigs",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink1_1",
-    "label": "Bone straight footer label",
-    "selector": ".footer-links-grid details:nth-child(1)>a:nth-of-type(2)",
-    "default": "Bone straight",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink1_2",
-    "label": "Bob curls footer label",
-    "selector": ".footer-links-grid details:nth-child(1)>a:nth-of-type(3)",
-    "default": "Bob curls",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink1_3",
-    "label": "Hair care footer label",
-    "selector": ".footer-links-grid details:nth-child(1)>a:nth-of-type(4)",
-    "default": "Hair care",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink1_4",
-    "label": "Buy gift card footer label",
-    "selector": ".footer-links-grid details:nth-child(1)>a:nth-of-type(5)",
-    "default": "Buy gift card",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink2_0",
-    "label": "Our blog footer label",
-    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(1)",
-    "default": "Our blog",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink2_1",
-    "label": "Contact us footer label",
-    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(2)",
-    "default": "Contact us",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink2_2",
-    "label": "Terms & conditions footer label",
-    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(3)",
-    "default": "Terms & conditions",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink2_3",
-    "label": "Privacy policy footer label",
-    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(4)",
-    "default": "Privacy policy",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink2_4",
-    "label": "Acceptable use footer label",
-    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(5)",
-    "default": "Acceptable use",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink2_5",
-    "label": "Ask us on WhatsApp footer label",
-    "selector": ".footer-links-grid details:nth-child(2)>a:nth-of-type(6)",
-    "default": "Ask us on WhatsApp",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
-    "key": "footerLink3_0",
-    "label": "Talk to Neto Hairs footer label",
-    "selector": ".footer-links-grid details:nth-child(3)>a:nth-of-type(1)",
-    "default": "Talk to Neto Hairs",
-    "mode": "text",
-    "group": "Menu & footer",
-    "max": 250
-  },
-  {
     "key": "reviewKicker",
     "label": "Review introduction label",
     "selector": "#reviews-kicker",
@@ -1440,7 +1323,7 @@
     "key": "modelShopButton",
     "label": "Video product button",
     "selector": ".model-buy",
-    "default": "Shop this look",
+    "default": "BUY",
     "mode": "text",
     "group": "Videos",
     "max": 250
@@ -1565,9 +1448,9 @@
   {
     "key": "drawerBrand",
     "group": "Header & navigation",
-    "label": "Menu brand text",
+    "label": "Menu logo accessible label",
     "default": "NETO HAIRS",
-    "selector": "#shop-drawer .drawer-heading>strong",
+    "selector": "#shop-drawer .menu-logo-label",
     "mode": "text",
     "max": 100
   },
@@ -1588,5 +1471,338 @@
     "selector": ".care-article-dialog button",
     "mode": "text",
     "max": 80
+  },
+  {
+    "key": "footerV2new",
+    "label": "Footer label: New arrivals",
+    "selector": "[data-footer-link=\"new\"]",
+    "default": "New arrivals",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2best",
+    "label": "Footer label: Best sellers",
+    "selector": "[data-footer-link=\"best\"]",
+    "default": "Best sellers",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2bouncy",
+    "label": "Footer label: Bouncy wigs",
+    "selector": "[data-footer-link=\"bouncy\"]",
+    "default": "Bouncy wigs",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2straight",
+    "label": "Footer label: Straight wigs",
+    "selector": "[data-footer-link=\"straight\"]",
+    "default": "Straight wigs",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2faq",
+    "label": "Footer label: FAQs",
+    "selector": "[data-footer-link=\"faq\"]",
+    "default": "FAQs",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2terms",
+    "label": "Footer label: Terms & conditions",
+    "selector": "[data-footer-link=\"terms\"]",
+    "default": "Terms & conditions",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2exchanges",
+    "label": "Footer label: Complaints & exchanges",
+    "selector": "[data-footer-link=\"exchanges\"]",
+    "default": "Complaints & exchanges",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2privacy",
+    "label": "Footer label: Privacy policy",
+    "selector": "[data-footer-link=\"privacy\"]",
+    "default": "Privacy policy",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2track",
+    "label": "Footer label: Track orders",
+    "selector": "[data-footer-link=\"track\"]",
+    "default": "Track orders",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2gift",
+    "label": "Footer label: Buy gift card",
+    "selector": "[data-footer-link=\"gift\"]",
+    "default": "Buy gift card",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2story",
+    "label": "Footer label: Our story",
+    "selector": "[data-footer-link=\"story\"]",
+    "default": "Our story",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "footerV2contact",
+    "label": "Footer label: Contact us",
+    "selector": "[data-footer-link=\"contact\"]",
+    "default": "Contact us",
+    "mode": "text",
+    "group": "Menu & footer",
+    "max": 100
+  },
+  {
+    "key": "reviewLocation1",
+    "label": "Review 1 location or source",
+    "selector": "#review-location1",
+    "default": "[Location or Instagram]",
+    "mode": "text",
+    "group": "Customer reviews",
+    "max": 120
+  },
+  {
+    "key": "reviewLocation2",
+    "label": "Review 2 location or source",
+    "selector": "#review-location2",
+    "default": "[Location or Instagram]",
+    "mode": "text",
+    "group": "Customer reviews",
+    "max": 120
+  },
+  {
+    "key": "reviewLocation3",
+    "label": "Review 3 location or source",
+    "selector": "#review-location3",
+    "default": "[Location or Instagram]",
+    "mode": "text",
+    "group": "Customer reviews",
+    "max": 120
+  },
+  {
+    "key": "reviewRating1",
+    "label": "Review 1 stars (1–5, blank to hide)",
+    "selector": "",
+    "default": "",
+    "mode": "text",
+    "group": "Customer reviews",
+    "max": 1
+  },
+  {
+    "key": "reviewRating2",
+    "label": "Review 2 stars (1–5, blank to hide)",
+    "selector": "",
+    "default": "",
+    "mode": "text",
+    "group": "Customer reviews",
+    "max": 1
+  },
+  {
+    "key": "reviewRating3",
+    "label": "Review 3 stars (1–5, blank to hide)",
+    "selector": "",
+    "default": "",
+    "mode": "text",
+    "group": "Customer reviews",
+    "max": 1
+  },
+  {
+    "key": "soldOutRibbon",
+    "label": "Sold-out photo ribbon",
+    "selector": ".sold-out-ribbon",
+    "default": "SOLD OUT",
+    "mode": "text",
+    "group": "Products & stock labels",
+    "max": 40
+  },
+  {
+    "key": "restockTitle",
+    "label": "Availability form title",
+    "default": "Get an availability update",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "restockButton",
+    "label": "Availability request button",
+    "default": "Notify me",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "partialStockNotice",
+    "label": "Sold-out options notice",
+    "default": "One or more options are currently sold out. Select an option to get notified.",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "restockSuccess",
+    "label": "Availability request success",
+    "default": "Request received. Neto Hairs can follow up using your contact details.",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "productDisclaimerDefault",
+    "label": "Default product disclaimer",
+    "default": "Product colours can look different on different screens. Check your selected length, weight and closure before ordering. Please contact Neto Hairs to confirm any detail that is not listed.",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "disclaimerTitle",
+    "label": "Product disclaimer heading",
+    "default": "Disclaimer",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "productReviewsTitle",
+    "label": "Product reviews heading",
+    "default": "Reviews",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "productReviewsEmpty",
+    "label": "Product reviews empty text",
+    "default": "No product reviews have been added yet.",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "shareProductReview",
+    "label": "Product review link",
+    "default": "Share your experience",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "specificationsTitle",
+    "label": "Specifications heading",
+    "default": "Specifications",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "showMore",
+    "label": "Show more text",
+    "default": "Show more",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "showLess",
+    "label": "Show less text",
+    "default": "Show less",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "readMore",
+    "label": "Read more text",
+    "default": "Read more",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "similarProductsTitle",
+    "label": "Similar products heading",
+    "default": "Similar products",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "selectProductOptions",
+    "label": "Sticky product options button",
+    "default": "Select options",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "shoppingBagTab",
+    "label": "Shopping bag tab",
+    "default": "Shopping bag",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "recentlyViewedTab",
+    "label": "Recently viewed tab",
+    "default": "Recently viewed",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
+  },
+  {
+    "key": "backToTop",
+    "label": "Back to top label",
+    "default": "Back to top",
+    "selector": "",
+    "mode": "text",
+    "group": "Product detail pages",
+    "max": 1000
   }
 ]
